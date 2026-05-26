@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Command Center — TrustLedger AI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body class="cyber-grid">
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo" onclick="location.href='index.html'">
+                <i class="fas fa-terminal accent-icon"></i> Trust<span>Ledger</span>
+            </div>
+            <div class="nav-links">
+                <span id="navAadhar" style="margin-right: 15px; font-size: 0.85rem; color: var(--accent-gold); display: flex; align-items: center; gap: 5px;"><i class="fas fa-user-shield"></i> --</span>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="invest.html">Invest</a>
+                <a href="resell.html">Resell Market</a>
+                <button class="logout-btn" onclick="logout()"><i class="fas fa-power-off"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-layout">
+        <div class="stats-grid">
+            <div class="glass-card stat-card">
+                <label>CURRENT TRUSTSCORE™</label>
+                <h2 id="displayScore">--</h2>
+                <div class="status-indicator">GRADE: <span id="displayGrade">-</span></div>
+            </div>
+            <div class="glass-card stat-card">
+                <label>TOTAL ACCOUNT VALUE</label>
+                <h2>₹<span id="totalValue">24,500</span></h2>
+                <div class="status-indicator green-text">+₹1,200 INTEREST</div>
+            </div>
+            <div class="glass-card stat-card">
+                <label>ACTIVE LOANS</label>
+                <h2 id="activeLoans">02</h2>
+                <div class="status-indicator">01 DUE IN 3 DAYS</div>
+            </div>
+        </div>
+
+        <div class="main-dashboard-grid">
+            <div class="glass-card portfolio-section">
+                <div class="section-header">
+                    <h3>Active Management</h3>
+                    <span class="ai-tag">LIVE</span>
+                </div>
+                
+                <div class="transaction-list" id="transactionList">
+                    <div class="trans-item">
+                        <div class="trans-info">
+                            <span>EMI Repayment - LN-9012</span>
+                            <small>Due Date: 15 Apr 2026</small>
+                        </div>
+                        <div class="trans-action">
+                            <span class="amount">₹2,450</span>
+                            <button class="btn-pay" onclick="payEMI(2450, 'LN-9012')">PAY NOW</button>
+                        </div>
+                    </div>
+
+                    <div class="trans-item">
+                        <div class="trans-info">
+                            <span>Debt Asset Purchase - LN-4432</span>
+                            <small>Third Person Acquisition</small>
+                        </div>
+                        <div class="trans-action">
+                            <span class="status-pill low">EARNING</span>
+                            <button class="btn-outline-small" onclick="location.href='resell.html'">SELL PART</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card log-section">
+                <h3>Global Ledger Logs</h3>
+                <div class="log-container" id="logContainer">
+                    <p class="log-entry"> > [SYSTEM] Aadhar Authentication Successful...</p>
+                    <p class="log-entry"> > [AI] Behavioral Quiz Score: 85% Synced...</p>
+                    <p class="log-entry"> > [RAZORPAY] Transaction ID: pay_123 verified...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

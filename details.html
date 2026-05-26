@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Profile — TrustLedger AI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/details.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="cyber-grid">
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <i class="fas fa-database accent-icon"></i> Trust<span>Ledger</span>
+            </div>
+            <div class="step-indicator">
+                <span class="step completed"><i class="fas fa-check"></i></span>
+                <span class="line active"></span>
+                <span class="step completed"><i class="fas fa-check"></i></span>
+                <span class="line active"></span>
+                <span class="step active">3</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container details-layout">
+        <div class="header-main">
+            <span class="version-badge">DATA ACQUISITION V2.4</span>
+            <h1>Financial <span>Verification</span></h1>
+            <p>Input your employment and banking details. Our AI will cross-verify this data with your Aadhar profile.</p>
+        </div>
+
+        <div class="form-grid">
+            <div class="glass-card form-card">
+                <div class="section-title"><i class="fas fa-briefcase"></i> Employment Information</div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>COMPANY NAME</label>
+                        <input type="text" id="companyName" placeholder="e.g. Google / IIT Patna">
+                    </div>
+                    <div class="input-group">
+                        <label>MONTHLY IN-HAND SALARY (₹)</label>
+                        <input type="number" id="monthlySalary" placeholder="e.g. 75000">
+                    </div>
+                </div>
+
+                <div class="section-title" style="margin-top: 30px;"><i class="fas fa-university"></i> Disbursement Account</div>
+                <div class="input-group">
+                    <label>BANK ACCOUNT NUMBER</label>
+                    <input type="text" id="accNumber" placeholder="XXXX XXXX XXXX 1234">
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>IFSC CODE</label>
+                        <input type="text" id="ifscCode" placeholder="SBIN000XXXX">
+                    </div>
+                    <div class="input-group">
+                        <label>ACCOUNT TYPE</label>
+                        <select id="accType">
+                            <option value="savings">Savings</option>
+                            <option value="current">Current</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button class="btn-glow-auth" id="submitDetails">
+                    SYNC DATA & CALCULATE FINAL GRADE <i class="fas fa-sync"></i>
+                </button>
+            </div>
+
+            <div class="glass-card status-panel">
+                <h3>Verification Engine</h3>
+                <div class="validation-list">
+                    <div class="val-item" id="val-aadhar">
+                        <i class="fas fa-check-circle active"></i> Aadhar Authenticated
+                    </div>
+                    <div class="val-item" id="val-quiz">
+                        <i class="fas fa-check-circle active"></i> Quiz Score: <span id="displayQuiz">--</span>
+                    </div>
+                    <div class="val-item" id="val-salary">
+                        <i class="fas fa-circle"></i> Employment Data
+                    </div>
+                    <div class="val-item" id="val-bank">
+                        <i class="fas fa-circle"></i> Bank Account Validation
+                    </div>
+                </div>
+                
+                <div class="security-note">
+                    <p>Note: We use Razorpay's penny-drop verification to validate your bank account instantly.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/details.js"></script>
+</body>
+</html>

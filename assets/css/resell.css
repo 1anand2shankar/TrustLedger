@@ -1,0 +1,68 @@
+.resell-layout { margin-top: 40px; }
+
+.market-header { margin-bottom: 30px; }
+.market-header h1 { font-size: 3rem; font-weight: 900; margin: 10px 0; }
+.market-header h1 span { color: var(--accent-gold); }
+
+.market-table-container { padding: 0; overflow: hidden; border: 1px solid var(--border-color); }
+
+.resell-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.resell-table th {
+    background: #0d1117;
+    padding: 20px;
+    font-size: 0.75rem;
+    color: var(--text-grey);
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.resell-table td {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.asset-info span { display: block; color: var(--text-white); }
+.asset-info small { color: var(--text-grey); font-size: 0.7rem; }
+
+.accent-text { color: var(--accent-gold); font-size: 1.1rem; }
+.green-text { color: #4caf50; }
+
+/* Status Pills */
+.status-pill {
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 900;
+}
+.status-pill.low { background: rgba(76, 175, 80, 0.2); color: #4caf50; }
+.status-pill.high { background: rgba(244, 67, 54, 0.2); color: #f44336; }
+
+.btn-buy {
+    background: transparent;
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+    padding: 8px 15px;
+    font-weight: 900;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-buy:hover {
+    background: var(--accent-gold);
+    color: black;
+    box-shadow: 0 0 15px rgba(255, 183, 0, 0.3);
+}
+
+.info-footer {
+    margin-top: 30px;
+    color: var(--text-grey);
+    font-size: 0.8rem;
+    text-align: center;
+}

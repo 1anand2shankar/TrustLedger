@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identity Vault — TrustLedger AI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="cyber-grid">
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo" onclick="location.href='index.html'" style="cursor:pointer">
+                <i class="fas fa-coins accent-icon"></i> Trust<span>Ledger</span>
+            </div>
+            <div class="nav-status">
+                <span class="secure-tag"><i class="fas fa-lock"></i> 256-BIT ENCRYPTION</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="login-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <span class="version-badge">GATEWAY ACCESS V2.4</span>
+                <h2>Identity <span>Verification</span></h2>
+                <p>Enter your 12-digit Aadhar number to initialize the AI Risk Profile.</p>
+            </div>
+
+            <div class="auth-body">
+                <div class="input-field">
+                    <label>AADHAR NUMBER</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-id-card"></i>
+                        <input type="text" id="aadharInput" placeholder="0000 0000 0000" maxlength="14">
+                    </div>
+                </div>
+
+                <div class="input-field">
+                    <label>ACCESS ROLE</label>
+                    <div class="role-switch">
+                        <button class="role-btn active" data-role="borrower">BORROWER</button>
+                        <button class="role-btn" data-role="lender">INVESTOR</button>
+                    </div>
+                </div>
+
+                <button class="btn-glow-auth" id="loginBtn">
+                    <span class="btn-text">INITIALIZE AUTHENTICATION</span>
+                    <i class="fas fa-fingerprint"></i>
+                </button>
+            </div>
+
+            <div class="auth-footer">
+                <p><i class="fas fa-info-circle"></i> An OTP will be sent to your Aadhar-linked mobile number.</p>
+            </div>
+        </div>
+
+        <div class="security-side-panel">
+            <div class="visual-scanner">
+                <div class="scan-line"></div>
+                <i class="fas fa-user-shield"></i>
+            </div>
+            <h3>Why Aadhar?</h3>
+            <p>PeerLend uses Aadhaar e-KYC to ensure that every participant in the marketplace is a verified citizen, eliminating the risk of ghost profiles.</p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js"></script>
+    <script src="assets/js/login.js"></script>
+</body>
+</html>

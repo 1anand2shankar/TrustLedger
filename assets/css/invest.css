@@ -1,0 +1,104 @@
+:root {
+    --gold: #ffb700;
+    --bg-dark: #0d1117;
+    --border: rgba(255, 183, 0, 0.2);
+}
+
+body.scene {
+    background: radial-gradient(circle at center, #161b22 0%, #050505 100%);
+    perspective: 1500px; /* Essential for 3D depth */
+    overflow-x: hidden;
+}
+
+.market-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 100px 20px;
+    transform: rotateX(15deg); /* Tilted floor effect */
+}
+
+.loan-card-3d {
+    position: relative;
+    width: 350px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card-content {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 30px;
+    color: white;
+    transform: translateZ(50px); /* Lifts the content off the card base */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.loan-card-3d:hover {
+    transform: translateZ(100px) rotateX(-10deg) scale(1.05);
+}
+
+/* Floating Shadow */
+.card-shadow {
+    position: absolute;
+    bottom: -50px;
+    left: 10%;
+    width: 80%;
+    height: 30px;
+    background: rgba(255, 183, 0, 0.15);
+    filter: blur(25px);
+    border-radius: 50%;
+    transform: rotateX(90deg) translateZ(-80px);
+    transition: 0.6s;
+}
+
+.loan-card-3d:hover .card-shadow {
+    background: rgba(255, 183, 0, 0.3);
+    filter: blur(35px);
+}
+
+/* Typography & Buttons */
+.loan-title { font-size: 1.4rem; margin: 15px 0 5px; }
+.id-tag { color: #848d97; font-size: 0.8rem; margin-bottom: 20px; }
+
+.stats-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.val { font-size: 1.2rem; font-weight: 900; }
+.gold { color: var(--gold); }
+
+.investment-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.investment-form input {
+    background: #000;
+    border: 1px solid #333;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 60%;
+}
+
+.btn-3d {
+    background: var(--gold);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: 900;
+    cursor: pointer;
+    flex-grow: 1;
+}
+
+.btn-3d:hover {
+    box-shadow: 0 0 20px var(--gold);
+}
