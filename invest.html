@@ -33,88 +33,12 @@
             <p>Select a floating asset to fund. 3D Fractional Lending enabled.</p>
         </div>
 
-        <div class="market-container"> <div class="loan-card-3d">
-                <div class="card-content">
-                    <div class="card-top-flex">
-                        <span class="grade-pill grade-a">GRADE A+</span>
-                        <span class="trust-score-mini">92% Trust</span>
-                    </div>
-                    
-                    <h3 class="loan-title">Education Expansion</h3>
-                    <p class="id-tag"><i class="fas fa-fingerprint"></i> ID: AD-9012</p>
-
-                    <div class="stats-row">
-                        <div class="stat">
-                            <label>TOTAL REQ</label>
-                            <div class="val">₹50,000</div>
-                        </div>
-                        <div class="stat">
-                            <label>EST. ROI</label>
-                            <div class="val gold">14%</div>
-                        </div>
-                    </div>
-
-                    <div class="progress-section">
-                        <div class="bar-container">
-                            <div class="bar-fill" style="width: 70%;"></div>
-                        </div>
-                        <div class="progress-labels">
-                            <span>70% Funded</span>
-                            <span>₹15k Left</span>
-                        </div>
-                    </div>
-
-                    <div class="investment-form">
-                        <input type="number" id="amt1" placeholder="Min ₹5,000">
-                        <button class="btn-3d" onclick="handleInvest(50000, 15000, 'amt1')">FUND PART</button>
-                    </div>
-                </div>
-                <div class="card-shadow"></div>
-            </div>
-
-            <div class="loan-card-3d">
-                <div class="card-content">
-                    <div class="card-top-flex">
-                        <span class="grade-pill grade-b">GRADE B</span>
-                        <span class="trust-score-mini">68% Trust</span>
-                    </div>
-                    
-                    <h3 class="loan-title">Startup Inventory</h3>
-                    <p class="id-tag"><i class="fas fa-fingerprint"></i> ID: AD-4432</p>
-
-                    <div class="stats-row">
-                        <div class="stat">
-                            <label>TOTAL REQ</label>
-                            <div class="val">₹1,00,000</div>
-                        </div>
-                        <div class="stat">
-                            <label>EST. ROI</label>
-                            <div class="val gold">18%</div>
-                        </div>
-                    </div>
-
-                    <div class="progress-section">
-                        <div class="bar-container">
-                            <div class="bar-fill" style="width: 25%;"></div>
-                        </div>
-                        <div class="progress-labels">
-                            <span>25% Funded</span>
-                            <span>₹75k Left</span>
-                        </div>
-                    </div>
-
-                    <div class="investment-form">
-                        <input type="number" id="amt2" placeholder="Min ₹5,000">
-                        <button class="btn-3d" onclick="handleInvest(100000, 75000, 'amt2')">FUND PART</button>
-                    </div>
-                </div>
-                <div class="card-shadow"></div>
-            </div>
-
+        <div class="market-container" id="marketContainer">
+            <!-- Dynamic 3D Loan Cards Loaded via invest.js -->
         </div>
     </div>
 
-    <script src="assets/js/invest.js">
-    </script>
+    <script src="assets/js/nav-sync.js"></script>
+    <script src="assets/js/invest.js"></script>
 </body>
 </html>

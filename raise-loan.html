@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raise Loan Request — TrustLedger AI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/raise-loan.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="cyber-grid">
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo" onclick="location.href='index.html'" style="cursor:pointer">
+                <i class="fas fa-coins accent-icon"></i> Trust<span>Ledger</span>
+            </div>
+            <div class="nav-links">
+                <!-- Dynamically updated by nav-sync.js -->
+            </div>
+        </div>
+    </nav>
+
+    <div class="container raise-loan-layout">
+        <div class="header-main">
+            <span class="version-badge">DECENTRALIZED CREDIT ISSUANCE V2.4</span>
+            <h1>Raise Loan <span>Request</span></h1>
+            <p>Deploy your credit need onto the global investor ledger. Your interest rate is dynamically calculated based on your TrustScore™ grade.</p>
+        </div>
+
+        <div class="form-grid">
+            <div class="glass-card form-card">
+                <div class="section-title"><i class="fas fa-file-invoice-dollar"></i> Loan Parameters</div>
+                
+                <div class="input-group">
+                    <label>LOAN PURPOSE / TITLE</label>
+                    <select id="loanTitle">
+                        <option value="Education Tuition Support">Education Tuition Support</option>
+                        <option value="SME Business Stock Upgrade">SME Business Stock Upgrade</option>
+                        <option value="Emergency Medical Coverage">Emergency Medical Coverage</option>
+                        <option value="Home Renovation / Repair">Home Renovation / Repair</option>
+                        <option value="Asset Purchase Acquisition">Asset Purchase Acquisition</option>
+                    </select>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>REQUESTED AMOUNT (₹)</label>
+                        <input type="number" id="loanAmount" placeholder="e.g. 50000" min="5000" max="200000">
+                        <span class="input-hint">Range: ₹5,000 - ₹2,00,000</span>
+                    </div>
+                    <div class="input-group">
+                        <label>TENURE (MONTHS)</label>
+                        <select id="loanTenure">
+                            <option value="3">3 Months</option>
+                            <option value="6">6 Months</option>
+                            <option value="12" selected>12 Months</option>
+                            <option value="24">24 Months</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>EXPLAIN CREDIT REQUIREMENT</label>
+                    <textarea id="loanDesc" placeholder="Describe how you plan to use these funds and your repayment strategy. A detailed explanation builds investor confidence." rows="4"></textarea>
+                </div>
+
+                <button class="btn-glow-auth" id="submitLoanBtn">
+                    <span id="btnText">SIGN & DEPLOY LOAN REQUEST</span> <i class="fas fa-network-wired"></i>
+                </button>
+            </div>
+
+            <div class="glass-card preview-panel">
+                <h3>Smart Contract Estimator</h3>
+                <div class="preview-item">
+                    <span class="label">TrustScore™ Grade:</span>
+                    <span class="value" id="previewGrade">--</span>
+                </div>
+                <div class="preview-item">
+                    <span class="label">AI Locked ROI (p.a):</span>
+                    <span class="value accent-text" id="previewROI">--</span>
+                </div>
+                <hr class="divider">
+                <div class="preview-item">
+                    <span class="label">Estimated Monthly EMI:</span>
+                    <span class="value" id="previewEMI">₹0</span>
+                </div>
+                <div class="preview-item">
+                    <span class="label">Total Repayment Amt:</span>
+                    <span class="value" id="previewTotal">₹0</span>
+                </div>
+
+                <div class="ledger-visual">
+                    <div class="visual-status">
+                        <span class="dot pulse"></span>
+                        <span class="text">AI CREDIT ENGINE ACTIVE</span>
+                    </div>
+                    <p class="desc">Upon deployment, this request will be visible in the Investment Marketplace. Lenders can fractionalize and fund parts of your request.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/nav-sync.js"></script>
+    <script src="assets/js/raise-loan.js"></script>
+</body>
+</html>

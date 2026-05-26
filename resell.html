@@ -51,32 +51,7 @@
                     </tr>
                 </thead>
                 <tbody id="resellBody">
-                    <tr>
-                        <td>
-                            <div class="asset-info">
-                                <span>#LN-9012</span>
-                                <small>Borrower: Grade A</small>
-                            </div>
-                        </td>
-                        <td>₹10,000</td>
-                        <td class="accent-text">₹9,200</td>
-                        <td class="green-text">14.2%</td>
-                        <td><span class="status-pill low">LOW</span></td>
-                        <td><button class="btn-buy" onclick="buyDebt(9200, 'LN-9012')">BUY DEBT</button></td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <div class="asset-info">
-                                <span>#LN-4432</span>
-                                <small>Borrower: Grade B</small>
-                            </div>
-                        </td>
-                        <td>₹5,000</td>
-                        <td class="accent-text">₹4,100</td>
-                        <td class="green-text">18.5%</td>
-                        <td><span class="status-pill high">HIGH</span></td>
-                        <td><button class="btn-buy" onclick="buyDebt(4100, 'LN-4432')">BUY DEBT</button></td>
-                    </tr>
+                    <!-- Dynamic Sell Requests rendered via resell.js -->
                 </tbody>
             </table>
         </div>
@@ -86,6 +61,7 @@
         </div>
     </div>
 
+    <script src="assets/js/nav-sync.js"></script>
     <script src="assets/js/resell.js"></script>
 </body>
 </html>
